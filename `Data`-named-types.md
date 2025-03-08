@@ -1,0 +1,2 @@
+The types named with `Data` are supposed to be the raw data of what can be a class. For instance, `NodeData` contains the data that describes a single node. A node can be used in many connections, but `NodeData` does not include them since they do not refer to a single node data. `Node`, on the other hand, can have complicated attributes using getters since it's a class.
+A `Data` named type should be a POJO, allowing them to be easily transmitted to other modules, even in a different language or machine.
