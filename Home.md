@@ -1,1 +1,1 @@
-Welcome to the modulee-frontend wiki!
+Welcome to the Modulee wiki!
