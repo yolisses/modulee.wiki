@@ -1,5 +1,3 @@
-# Node Types
-
 Modulee uses a small set of nodes that users can combine to create modules of
 increasing complexity. Below is a list of node types, grouped by category,
 describing what each does.
